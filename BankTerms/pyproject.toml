@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bankterms"
+version = "1.0.0"
+description = "SQLite-хранилище и сравнение условий банковских и страховых продуктов"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+bankterms = "bankterms.cli:main"
+
+[tool.setuptools]
+packages = ["bankterms"]
+
+[tool.setuptools.package-data]
+bankterms = ["schema.sql"]
+
+[tool.ruff]
+line-length = 100

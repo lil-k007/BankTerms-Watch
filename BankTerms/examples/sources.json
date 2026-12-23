@@ -1,0 +1,11 @@
+[
+  {
+    "bank_id": "vtb",
+    "bank": "ВТБ",
+    "source_url": "https://www.vtb.ru/personal/kredit/nalichnymi/",
+    "required_fields": [
+      "annual_rate_percent_min", "annual_rate_percent_max",
+      "psk_percent_min", "psk_percent_max"
+    ]
+  }
+]

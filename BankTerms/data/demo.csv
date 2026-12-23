@@ -1,0 +1,5 @@
+﻿Дата проверки (UTC);Банк;Тип;Продукт;Код варианта;Вариант;Событие;Параметр;Было;Стало;Разница;Единица разницы;Приоритет;Валюта до;Валюта после;Версия до;Версия после;Источник
+2026-12-23T12:00:00.000000+00:00;Учебный банк;auto_loan;Автокредит;demo_auto:default;;Исчезновение;;;;;;3;RUB;;5;;https://demo.example/products
+2026-12-23T10:00:00.000000+00:00;ВТБ;credit;Кредит наличными;vtb_credit_cash:default;;Изменение;annual_rate_percent_min;9,6;10,6;1,0;п. п.;3;RUB;RUB;1;2;https://www.vtb.ru/personal/kredit/nalichnymi/
+2026-12-23T12:00:00.000000+00:00;Учебный банк;credit;Кредит наличными;demo_cash_plus;С услугой;Изменение;rate_conditions;При подключении услуги;При подключении услуги на весь срок;;;2;;;4;12;https://demo.example/products
+2026-12-23T12:00:00.000000+00:00;Учебный банк;debit_card;Дебетовая карта;demo_debit:default;;Изменение;extra_data.cashback_percent;3;5;2,0;п. п.;2;RUB;RUB;8;13;https://demo.example/products

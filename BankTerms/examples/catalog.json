@@ -1,0 +1,81 @@
+{
+  "source_url": "https://demo.example/products",
+  "observed_at": "2026-12-16T12:00:00Z",
+  "items": [
+    {
+      "product_type": "credit",
+      "product_id": "demo_cash",
+      "product_name": "Кредит наличными",
+      "offer_id": "demo_cash_standard",
+      "variant_name": "Без услуги",
+      "annual_rate_percent_min": 18,
+      "psk_percent_min": 20.5
+    },
+    {
+      "product_type": "credit",
+      "product_id": "demo_cash",
+      "product_name": "Кредит наличными",
+      "offer_id": "demo_cash_plus",
+      "variant_name": "С услугой",
+      "annual_rate_percent_min": 12,
+      "psk_percent_min": 21.3,
+      "rate_conditions": "При подключении услуги"
+    },
+    {
+      "product_type": "auto_loan",
+      "product_id": "demo_auto",
+      "product_name": "Автокредит",
+      "currency": "RUB",
+      "amount_max": 5000000,
+      "annual_rate_percent_min": 15,
+      "extra_data": {"down_payment_percent_min": 20}
+    },
+    {
+      "product_type": "mortgage",
+      "product_id": "demo_mortgage",
+      "product_name": "Ипотека",
+      "term_months_max": 360,
+      "annual_rate_percent_min": 16,
+      "extra_data": {"property_type": "Новостройка"}
+    },
+    {
+      "product_type": "credit_card",
+      "product_id": "demo_credit_card",
+      "product_name": "Кредитная карта",
+      "currency": "RUB",
+      "amount_max": 300000,
+      "extra_data": {"grace_period_days": 120, "service_fee_monthly": 0}
+    },
+    {
+      "product_type": "debit_card",
+      "product_id": "demo_debit",
+      "product_name": "Дебетовая карта",
+      "currency": "RUB",
+      "extra_data": {"cashback_percent": 3, "service_fee_monthly": 99}
+    },
+    {
+      "product_type": "deposit",
+      "product_id": "demo_deposit",
+      "product_name": "Срочный вклад",
+      "currency": "RUB",
+      "amount_min": 10000,
+      "annual_rate_percent_max": 15.5,
+      "extra_data": {"term_days": 90, "capitalization": true}
+    },
+    {
+      "product_type": "savings_account",
+      "product_id": "demo_savings",
+      "product_name": "Накопительный счёт",
+      "annual_rate_percent_max": 13,
+      "extra_data": {"promo_months": 2, "balance_type": "Ежедневный остаток"}
+    },
+    {
+      "product_type": "insurance",
+      "product_subtype": "travel",
+      "product_id": "demo_travel",
+      "product_name": "Страхование путешественников",
+      "currency": "EUR",
+      "extra_data": {"coverage_amount": 50000, "deductible": 100, "risks": ["Травма", "Болезнь"]}
+    }
+  ]
+}
