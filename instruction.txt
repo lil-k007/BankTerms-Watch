@@ -1,0 +1,30 @@
+запуск сервера: python3 -m http.server 8000 --bind 127.0.0.1 --directory fixtures
+запуск скрипта: python3 fetch.py
+остановка сервера: Ctrl+C
+проверка запущенных серверов: lsof -nP -iTCP:8000 -iTCP:8001 -sTCP:LISTEN
+остановка: kill [PID]
+
+
+чтобы сделать скриншоты с отдельным PEM (privacy enhanced. mail):
+РЕМ -- текстовый формат, чтобы хранить сертификаты!
+
+cd "$HOME/Desktop/CODEX/ALPHA_IVR" && /opt/anaconda3/bin/python3 -B - <<'PY'
+import ssl
+from pathlib import Path
+from urllib.request import HTTPRedirectHandler, HTTPSHandler, build_opener, install_opener
+import fetch
+
+class NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+assert all(url.startswith('https://www.vtb.ru/') for url, _ in fetch.sources)
+cert = Path.home() / 'Downloads/russian_trusted_root_ca_pem.crt'
+context = ssl.create_default_context()
+context.load_verify_locations(cafile=str(cert))
+
+opener = build_opener(HTTPSHandler(context=context), NoRedirect())
+opener.addheaders = [('User-Agent', 'BankTermsWatch-Test/0.1')]
+install_opener(opener)
+fetch.main()
+PY
